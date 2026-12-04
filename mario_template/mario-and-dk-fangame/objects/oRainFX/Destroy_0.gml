@@ -1,0 +1,12 @@
+drop_x = undefined;
+drop_y = undefined;
+drop_speed = undefined;
+drop_wind = undefined;
+splash_x = undefined;
+splash_y = undefined;
+splash_vx = undefined;
+splash_vy = undefined;
+splash_life = undefined;
+splash_active = undefined;
+splash_spawn_y = undefined;
+splash_bounced = undefined;

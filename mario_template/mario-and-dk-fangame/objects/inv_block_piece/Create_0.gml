@@ -1,0 +1,17 @@
+is_hit = false;
+anim_timer = 0;
+y_start = y;
+sprite_index = inv_block;
+image_speed = 0;
+image_index = 1;
+got_hit = false
+break_animation = false
+coin_animation = false
+last_frame_done = false
+coin_animation_end = false
+y_speed = -3;   // Monte vers le haut
+timer = 0;      // Compte le temps de montée
+life = 20;      // Temps total avant disparition (≈0.33s)
+
+
+

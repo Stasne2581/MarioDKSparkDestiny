@@ -1,0 +1,1 @@
+global.have_hammer = false

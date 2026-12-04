@@ -1,0 +1,1 @@
+global.level1done = false

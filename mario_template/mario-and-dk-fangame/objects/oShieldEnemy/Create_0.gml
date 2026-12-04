@@ -1,0 +1,14 @@
+xspd = 0;
+yspd = 0;
+grav = 0.25;
+termVel = 8;
+move_speed = 0.45;
+facing = -1;
+on_ground = false;
+is_dead = false;
+death_timer = 0;
+shield_active = true;
+shield_hit_by_dk = false;
+hit_sfx_played = false;
+sprite_index = spr_shield_enemy;
+image_speed = 0.15;

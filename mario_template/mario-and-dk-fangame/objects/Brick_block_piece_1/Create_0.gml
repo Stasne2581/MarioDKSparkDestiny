@@ -1,0 +1,10 @@
+is_hit = false;
+anim_timer = 0;
+y_start = y;
+got_hit = false;
+coin_animation = false;
+coin_animation_end = false;
+hits = 0;   // ❗ nombre de pièces déjà données<
+image_speed = 0;
+prev_player_below = false;
+hit_from_ground_pound = false;
