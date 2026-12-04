@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"roi_boo_bossfight",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":234.84662,
+  "exportDir":"",
+  "name":"roi_boo_bossfight",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"roi_boo_bossfight.ogg",
+  "volume":1.0,
+}

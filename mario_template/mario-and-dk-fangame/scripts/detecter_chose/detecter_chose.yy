@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"detecter_chose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"detecter_chose",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

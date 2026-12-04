@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"movements_and_inputs",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"movements_and_inputs",
+  "parent":{
+    "name":"worldmap",
+    "path":"folders/Scripts/player_scripts/worldmap.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

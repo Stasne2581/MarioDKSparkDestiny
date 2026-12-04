@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_water_follow_mario",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_water_follow_mario",
+  "parent":{
+    "name":"mario",
+    "path":"folders/Scripts/player_scripts/mario.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

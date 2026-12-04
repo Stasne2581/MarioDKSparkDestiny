@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_life_and_coins",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_life_and_coins",
+  "parent":{
+    "name":"both",
+    "path":"folders/Scripts/player_scripts/both.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

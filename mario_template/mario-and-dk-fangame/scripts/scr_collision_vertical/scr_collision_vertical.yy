@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_collision_vertical",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_collision_vertical",
+  "parent":{
+    "name":"both",
+    "path":"folders/Scripts/player_scripts/both.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

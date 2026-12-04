@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"hit6",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.0681179,
+  "exportDir":"",
+  "name":"hit6",
+  "parent":{
+    "name":"hit_normal",
+    "path":"folders/Sons/hit_normal.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"hit6.WAV",
+  "volume":1.0,
+}

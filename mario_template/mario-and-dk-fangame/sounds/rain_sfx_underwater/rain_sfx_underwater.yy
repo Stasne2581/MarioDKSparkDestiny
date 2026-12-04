@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"rain_sfx_underwater",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1817.1309,
+  "exportDir":"",
+  "name":"rain_sfx_underwater",
+  "parent":{
+    "name":"sfx",
+    "path":"folders/Sons/sfx.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"rain_sfx_underwater.MP3",
+  "volume":1.0,
+}

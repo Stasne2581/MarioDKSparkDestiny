@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mario_sprint_pet",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.0087528,
+  "exportDir":"",
+  "name":"mario_sprint_pet",
+  "parent":{
+    "name":"mario",
+    "path":"folders/Sons/sfx/mario.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mario_sprint_pet.ogg",
+  "volume":1.0,
+}

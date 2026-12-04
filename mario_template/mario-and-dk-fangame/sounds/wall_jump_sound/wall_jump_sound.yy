@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"wall_jump_sound",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":9.646508,
+  "exportDir":"",
+  "name":"wall_jump_sound",
+  "parent":{
+    "name":"mario",
+    "path":"folders/Sons/sfx/mario.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"wall_jump_sound.ogg",
+  "volume":1.0,
+}

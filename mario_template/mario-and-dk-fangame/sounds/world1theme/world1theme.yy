@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"world1theme",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":157.15265,
+  "exportDir":"",
+  "name":"world1theme",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"world1theme.mp3",
+  "volume":1.0,
+}

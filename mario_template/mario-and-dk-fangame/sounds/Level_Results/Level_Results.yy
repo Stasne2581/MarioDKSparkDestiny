@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Level_Results",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":44.396553,
+  "exportDir":"",
+  "name":"Level_Results",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Level_Results.ogg",
+  "volume":1.0,
+}

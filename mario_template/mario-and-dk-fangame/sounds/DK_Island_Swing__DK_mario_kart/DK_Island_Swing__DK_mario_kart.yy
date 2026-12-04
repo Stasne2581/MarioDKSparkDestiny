@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"DK_Island_Swing__DK_mario_kart",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":192.35411,
+  "exportDir":"",
+  "name":"DK_Island_Swing__DK_mario_kart",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"DK_Island_Swing__DK_mario_kart.ogg",
+  "volume":1.0,
+}

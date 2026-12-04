@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_dk_punch",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_dk_punch",
+  "parent":{
+    "name":"dk",
+    "path":"folders/Scripts/player_scripts/dk.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_after_tp_dk",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_after_tp_dk",
+  "parent":{
+    "name":"dk",
+    "path":"folders/Scripts/player_scripts/dk.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

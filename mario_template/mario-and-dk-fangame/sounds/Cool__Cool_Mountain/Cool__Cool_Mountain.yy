@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Cool__Cool_Mountain",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":191.14667,
+  "exportDir":"",
+  "name":"Cool__Cool_Mountain",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Cool__Cool_Mountain.ogg",
+  "volume":1.0,
+}

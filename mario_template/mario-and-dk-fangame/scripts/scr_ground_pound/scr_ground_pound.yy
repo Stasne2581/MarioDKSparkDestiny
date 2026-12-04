@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ground_pound",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ground_pound",
+  "parent":{
+    "name":"mario",
+    "path":"folders/Scripts/player_scripts/mario.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

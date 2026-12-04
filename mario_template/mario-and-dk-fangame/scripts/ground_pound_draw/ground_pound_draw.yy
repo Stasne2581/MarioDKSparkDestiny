@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ground_pound_draw",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ground_pound_draw",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"mario_animations",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"mario_animations",
+  "parent":{
+    "name":"worldmap",
+    "path":"folders/Scripts/player_scripts/worldmap.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

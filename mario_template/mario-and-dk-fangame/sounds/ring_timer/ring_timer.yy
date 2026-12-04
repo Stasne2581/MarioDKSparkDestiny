@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"ring_timer",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":7.105306,
+  "exportDir":"",
+  "name":"ring_timer",
+  "parent":{
+    "name":"sfx",
+    "path":"folders/Sons/sfx.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"ring_timer.WAV",
+  "volume":1.0,
+}

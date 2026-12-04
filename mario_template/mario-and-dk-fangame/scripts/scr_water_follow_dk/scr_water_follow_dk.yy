@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_water_follow_dk",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_water_follow_dk",
+  "parent":{
+    "name":"both",
+    "path":"folders/Scripts/player_scripts/both.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

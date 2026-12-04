@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"skidchose_glisser",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"skidchose_glisser",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

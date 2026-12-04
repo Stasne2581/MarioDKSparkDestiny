@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"bob_omb_battlefield",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":162.27411,
+  "exportDir":"",
+  "name":"bob_omb_battlefield",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"bob_omb_battlefield.ogg",
+  "volume":1.0,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"kirby_beach_underwater",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":2,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":929.00714,
+  "exportDir":"",
+  "name":"kirby_beach_underwater",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"kirby_beach_underwater.mp3",
+  "volume":0.73,
+}

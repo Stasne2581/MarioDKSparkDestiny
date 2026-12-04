@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"water_waves_bgs",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":40.067688,
+  "exportDir":"",
+  "name":"water_waves_bgs",
+  "parent":{
+    "name":"sfx",
+    "path":"folders/Sons/sfx.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"water_waves_bgs.ogg",
+  "volume":1.0,
+}

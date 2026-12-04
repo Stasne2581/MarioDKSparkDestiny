@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"dk_roll",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"dk_roll",
+  "parent":{
+    "name":"dk",
+    "path":"folders/Scripts/player_scripts/dk.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

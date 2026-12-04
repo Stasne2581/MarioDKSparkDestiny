@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"red_coin_4",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.41795918,
+  "exportDir":"",
+  "name":"red_coin_4",
+  "parent":{
+    "name":"red_coin",
+    "path":"folders/Sons/red_coin.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"red_coin_4.WAV",
+  "volume":1.0,
+}

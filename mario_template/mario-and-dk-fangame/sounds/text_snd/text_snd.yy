@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"text_snd",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.116099775,
+  "exportDir":"",
+  "name":"text_snd",
+  "parent":{
+    "name":"text_box",
+    "path":"folders/Sons/sfx/text_box.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"text_snd.WAV",
+  "volume":0.69,
+}

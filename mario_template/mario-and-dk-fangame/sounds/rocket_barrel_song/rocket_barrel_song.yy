@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"rocket_barrel_song",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":5,
+  "conversionMode":0,
+  "duration":234.84662,
+  "exportDir":"",
+  "name":"rocket_barrel_song",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"rocket_barrel_song.ogg",
+  "volume":1.0,
+}

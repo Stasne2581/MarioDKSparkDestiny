@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"DK_Island_Swing_goated",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":7,
+  "conversionMode":0,
+  "duration":262.01398,
+  "exportDir":"",
+  "name":"DK_Island_Swing_goated",
+  "parent":{
+    "name":"ost",
+    "path":"folders/Sons/ost.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"DK_Island_Swing_goated.ogg",
+  "volume":1.0,
+}

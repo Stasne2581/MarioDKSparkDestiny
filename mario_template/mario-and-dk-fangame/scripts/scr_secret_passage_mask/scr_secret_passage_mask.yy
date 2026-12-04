@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_secret_passage_mask",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_secret_passage_mask",
+  "parent":{
+    "name":"both",
+    "path":"folders/Scripts/player_scripts/both.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_tp_to_mario",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_tp_to_mario",
+  "parent":{
+    "name":"dk",
+    "path":"folders/Scripts/player_scripts/dk.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
